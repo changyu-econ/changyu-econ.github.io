@@ -1,36 +1,25 @@
 ---
-layout: archive
-title: "Publications"
+layout: single
+title: "Research"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<h2>Research interests</h2>
 
-{% include base_path %}
+<ul>
+  <li>Behavioural Decision Theory and Preference Evolution</li>
+  <li>Behavioural Economics of Communication and Social Media</li>
+</ul>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>Work in progress</h2>
 
+<h3>Online Firestorms and Evolving Preferences</h3>
 
-
+<p>
+  This project develops a theoretical model of how negative
+  public discussion shapes consumer beliefs
+  and consumption choices. It examines the role of
+  influencer communication, the firm's choice of payment, 
+  and firms' subsequent pricing decisions.
+</p>
